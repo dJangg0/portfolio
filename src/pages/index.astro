@@ -9,7 +9,7 @@ const projects = [
     title: 'Condurence',
     status: 'DEV',
     statusClass: 'dev',
-    description: 'Native desktop Agentic Development Environment for multi-agent orchestration, built with Tauri v2 and React. Parallel git-worktree workspaces with live diffs and terminals, plus a canvas that wires agents into delegation, verification and escalation rules.',
+    description: 'Native desktop Agentic Development Environment for multi-agent orchestration, inspired by Conductor and built with Tauri v2 and React. Agents get roles and skills, run in parallel git-worktree workspaces with live diffs and terminals, and are wired on a canvas into delegation, verification and escalation rules.',
     stack: ['Rust', 'Tauri v2', 'React', 'TypeScript', 'React Flow', 'MCP'],
     image: '/projects/condurence-app.png',
     imageAlt: 'Condurence app splash screen: the three-lane mark with the tagline Agentic development environment',
@@ -57,7 +57,7 @@ const projects = [
     title: 'Online Coop',
     status: 'LIVE',
     statusClass: 'live',
-    description: 'Digital payment + transaction system for a school cafeteria. Secure admin dashboard for sales tracking, student balances and cashless checkout.',
+    description: 'Digital payment and transaction system for a school cafeteria, with an admin dashboard for sales tracking, student balances and cashless checkout.',
     stack: ['Node.js', 'React', 'TypeScript', 'Firebase', 'OAuth'],
     image: '/coop.png',
   },
@@ -67,7 +67,7 @@ const projects = [
     title: 'Hackafest Vulnerable Web App',
     status: 'LIVE',
     statusClass: 'live',
-    description: 'Deliberately vulnerable practice ground for web exploitation + CTF prep. Built for Hack4Gov aspirants to learn by breaking legally.',
+    description: 'A deliberately vulnerable web app for practicing web exploitation and preparing for CTFs. Built so Hack4Gov aspirants can learn by breaking things legally.',
     stack: ['Web security', 'CTF', 'Full-stack'],
     image: '/hack1.png',
   },
@@ -88,7 +88,7 @@ const projects = [
     title: 'Live Electrical Monitor',
     status: 'DEV',
     statusClass: 'dev',
-    description: 'Real-time voltage / current / temperature monitoring. Socket-driven live UI with sound alerts for overvoltage and thermal spikes.',
+    description: 'Real-time monitoring of voltage, current and temperature. A socket-driven live interface plays sound alerts on overvoltage and thermal spikes.',
     stack: ['Node.js', 'WebSockets', 'Realtime UI', 'IoT'],
     image: '/ppe.png',
   },
@@ -117,7 +117,7 @@ const projects = [
 const kits = [
   { label: 'Languages', values: ['TypeScript', 'JavaScript', 'Python', 'Java', 'Kotlin', 'SQL', 'HTML5', 'CSS3', 'Rust', 'Dart'] },
   { label: 'Web & Mobile', values: ['React', 'React Native', 'Astro', 'Ionic React', 'Node.js', 'Tailwind CSS', 'Sanity CMS', 'Android Studio', 'Flutter', 'Tauri v2', 'Fastify'] },
-  { label: 'DevOps & Delivery', values: ['Docker', 'Docker Compose', 'GitHub Actions', 'CI/CD', 'Git', 'GitHub', 'Linux', 'Conductor'] },
+  { label: 'DevOps & Delivery', values: ['Docker', 'Docker Compose', 'GitHub Actions', 'CI/CD', 'Git', 'GitHub', 'Linux', 'Conductor (ADE)'] },
   { label: 'AI & Tools', values: ['TensorFlow Lite', 'Machine learning', 'Transfer learning', 'CNN models', 'MediaPipe', 'FFmpeg', 'AI-assisted coding', 'MCP'] },
   { label: 'Security', values: ['Kali Linux', 'Nmap', 'Wireshark', 'OSINT', 'Information security'] },
   { label: 'Data & Realtime', values: ['Firebase', 'SQLite', 'PostgreSQL', 'MySQL', 'Supabase', 'WebSockets', 'Redis'] },
@@ -149,7 +149,7 @@ const experience = [
 ];
 
 const wins = [
-  { ix: '01', nm: 'Hack4Gov 3 — Region VI Champion', ds: 'Led ISAT U team · day-long CTF · July 16, 2024' },
+  { ix: '01', nm: 'Hack4Gov 3 — Region VI Champion', ds: 'Led team 1S4T3CH T4MB3Y · day-long CTF · July 16, 2024' },
   { ix: '02', nm: 'DOH Hack4Health — Top 10 National Finalist', ds: 'AbTech emergency response · DAP Tagaytay' },
   { ix: '03', nm: 'Civil Service Professional Passer', ds: 'Professional eligibility' },
   { ix: '04', nm: 'Top 101 · v1t Online CTF', ds: 'Ranked in the top 101 of 1,300+ participants' },
@@ -209,7 +209,7 @@ const wins = [
           <span class="glitch idle thin" data-text="Untal">Untal</span>
         </h1>
         <div class="role" aria-live="polite"><span class="pfx">&gt; </span><span id="role">Full-stack software developer</span><span class="caret" aria-hidden="true"></span></div>
-        <p class="lede">Computer Science graduate and full-stack software developer based in Iloilo, Philippines, with 2+ years in web and mobile development and 3+ years in freelance IT maintenance. I build applications end to end — from the interface to the pipeline that ships it. Hack4Gov Region VI champion and DOH Hack4Health Top 10 finalist.</p>
+        <p class="lede">Computer Science graduate and full-stack software developer based in Iloilo, Philippines, with 2+ years in web and mobile development and 3+ years in freelance IT maintenance. I build applications end to end — from the interface to the pipeline that ships it. Hack4Gov Region VI champion and DOH Hack4Health Top 10 finalist. Open to full-time roles and freelance projects.</p>
         <div class="cta">
           <a class="btn" href="#work" data-scramble>View work</a>
           <a class="btn ghost" href="/resume.pdf" target="_blank" rel="noopener noreferrer" data-scramble>View résumé</a>
@@ -241,6 +241,7 @@ const wins = [
       </div>
       <div class="about-grid">
         <div class="about-copy">
+          <p>I'm <strong>Leandro Jose Endriga Untal</strong>, a <strong>Computer Science graduate</strong> and full-stack software developer based in Iloilo, Philippines. I bring over two years of web and mobile development experience, alongside more than three years of freelance IT maintenance work.</p>
           <p>Recently I built <strong>XICAR</strong>, a ride-hailing app for Iloilo, from scratch; <strong>Condurence</strong>, a native desktop environment for orchestrating AI coding agents (Rust, Tauri, React); and <strong>IloX</strong>, a PWA that sends Bollinger Band trading alerts. Earlier work includes a <strong>clinic EHR prototype</strong> and <strong>Kim Flower Shop</strong>, an Astro storefront with a Sanity-managed catalog. I use <strong>Docker, GitHub Actions and CI/CD</strong> to make projects easier to build, test and deliver.</p>
           <p>My projects also span cashless campus payments, <strong>real-time electrical monitoring</strong> and an on-device <strong>ASL interpreter using CNNs and TensorFlow Lite</strong>. Security is where I sharpen my instincts — through CTFs, labs and competition.</p>
           <p>Hackathons shaped how I work: rapid prototyping, collaboration and clear decisions under pressure. I led my team to the <strong>Hack4Gov Region VI championship</strong> and reached the <strong>DOH Hack4Health national Top 10</strong> with AbTech.</p>
@@ -274,7 +275,7 @@ const wins = [
         <div class="record-copy">
           <span class="path">~/<em>ops</em> $ cat hack4gov.log</span>
           <div class="rank glitch" data-text="TOP 1">TOP 1<small>REGION VI</small></div>
-          <p>ISATECH Tradeans took the top spot at the Hack4Gov 3 Region VI finals — a day-long CTF where collaboration under pressure decided the win. Later took AbTech to the DOH Hack4Health national Top 10.</p>
+          <p>1S4T3CH T4MB3Y took the top spot at the Hack4Gov 3 Region VI finals — a day-long CTF where collaboration under pressure decided the win. I later led AbTech to the DOH Hack4Health national Top 10.</p>
           <dl class="meta">
             <dt>Event</dt><dd>Hack4Gov 3 Regional Finals</dd>
             <dt>Role</dt><dd>Team lead · CTF captain</dd>
@@ -363,7 +364,7 @@ const wins = [
           <span class="corner tl"></span><span class="corner br"></span>
           <div class="card-top"><span>LOG_01</span><span class="status live">HACK4GOV</span></div>
           <h3>Leading under pressure</h3>
-          <p>Led the ISAT U team through a day-long CTF. Fast triage, clear comms, no panic — top spot at the 2024 Region VI finals.</p>
+          <p>Led team 1S4T3CH T4MB3Y through a day-long CTF. Fast triage, clear comms, no panic — top spot at the 2024 Region VI finals.</p>
           <div class="tags"><span class="tag">CTF captain</span><span class="tag">Teamwork</span></div>
         </article>
         <article class="card" data-spot>
@@ -415,7 +416,7 @@ const wins = [
       <div class="sec-head">
         <span class="path">~/<em>contact</em> $ ./ping --open</span>
         <h2 class="glitch" data-text="Contact">Contact</h2>
-        <p class="lede">Building a web app, connecting backend services or improving how your software ships? I want to hear about it.</p>
+        <p class="lede">Open to full-time roles and freelance projects. Hiring, building a web app, connecting backend services or improving how your software ships? I want to hear about it.</p>
       </div>
       <div class="contact-box" data-spot>
         <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
