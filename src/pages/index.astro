@@ -24,7 +24,7 @@ const projects = [
     description: 'Installable PWA that watches commodities such as gold, silver and natural gas on Bollinger Bands. It sends Web Push alerts when price touches an outer band and retraces toward the median, firing once per touch cycle. The market-data feed is pluggable.',
     stack: ['React', 'TypeScript', 'Fastify', 'SQLite', 'Web Push', 'PWA'],
     image: '/projects/ilox-trading-assistant.png',
-    imageAlt: 'BandAlert monitor showing a gold (XAUUSD) chart with Bollinger bands, running on a simulated demo feed',
+    imageAlt: 'IloX Trading Assistant monitor showing a gold (XAUUSD) chart with Bollinger bands, running on a simulated demo feed',
     repoHref: 'https://github.com/dJangg0/IloX-Trading-Assistant',
   },
   {
@@ -77,7 +77,7 @@ const projects = [
     title: 'Thribo Screening Tool',
     status: 'LIVE',
     statusClass: 'live',
-    description: 'Responsive screening + assessment tool across mobile and web. Streamlines applicant evaluation. Access: thribo-app.web.app',
+    description: 'Responsive screening + assessment tool across mobile and web. Streamlines applicant evaluation.',
     stack: ['Ionic React', 'Node.js', 'TypeScript', 'Tailwind'],
     image: '/ojt1.png',
     href: 'https://thribo-app.web.app/',
@@ -115,16 +115,23 @@ const projects = [
 ];
 
 const kits = [
-  { label: 'Languages', values: ['TypeScript', 'JavaScript', 'Python', 'Java', 'Kotlin', 'SQL', 'HTML5', 'CSS3'] },
-  { label: 'Web & Mobile', values: ['React', 'React Native', 'Astro', 'Ionic React', 'Node.js', 'Tailwind CSS', 'Sanity CMS', 'Android Studio'] },
+  { label: 'Languages', values: ['TypeScript', 'JavaScript', 'Python', 'Java', 'Kotlin', 'SQL', 'HTML5', 'CSS3', 'Rust', 'Dart'] },
+  { label: 'Web & Mobile', values: ['React', 'React Native', 'Astro', 'Ionic React', 'Node.js', 'Tailwind CSS', 'Sanity CMS', 'Android Studio', 'Flutter', 'Tauri v2', 'Fastify'] },
   { label: 'DevOps & Delivery', values: ['Docker', 'Docker Compose', 'GitHub Actions', 'CI/CD', 'Git', 'GitHub', 'Linux', 'Conductor'] },
-  { label: 'AI & Tools', values: ['TensorFlow Lite', 'Machine learning', 'Transfer learning', 'CNN Models', 'MediaPipe', 'FFmpeg', 'AI-assisted coding'] },
+  { label: 'AI & Tools', values: ['TensorFlow Lite', 'Machine learning', 'Transfer learning', 'CNN models', 'MediaPipe', 'FFmpeg', 'AI-assisted coding', 'MCP'] },
   { label: 'Security', values: ['Kali Linux', 'Nmap', 'Wireshark', 'OSINT', 'Information security'] },
   { label: 'Data & Realtime', values: ['Firebase', 'SQLite', 'PostgreSQL', 'MySQL', 'Supabase', 'WebSockets', 'Redis'] },
   { label: 'CTF & Teams', values: ['Hack4Gov', 'Hack4Health', 'TryHackMe-style labs', 'Rapid prototyping'] },
 ];
 
 const experience = [
+  {
+    period: '2026',
+    role: 'Full-Stack Developer / DevOps',
+    organization: 'XICAR Ride-Hailing App',
+    description: 'Built a ride-hailing application for Iloilo from scratch, then ran its staging and beta environments, CI/CD automation, self-hosted services, and server and secrets management.',
+    tags: ['Full-stack', 'CI/CD', 'Infrastructure'],
+  },
   {
     period: 'JUN 2021 — PRESENT',
     role: 'Front-End Developer',
@@ -139,24 +146,14 @@ const experience = [
     description: 'Provide community-based device diagnostics and support, and configure network switches, Wi-Fi, DHCP and DNS for stable connectivity.',
     tags: ['IT support', 'Networking', 'Troubleshooting'],
   },
-  {
-    period: '2026',
-    role: 'Full-Stack Developer / DevOps',
-    organization: 'XICAR Ride-Hailing App',
-    description: 'Built a local Iloilo ride-hailing application from scratch and supported staging and beta environments, CI/CD automation, self-hosted services, secrets and server management.',
-    tags: ['Full-stack', 'CI/CD', 'Infrastructure'],
-  },
 ];
 
 const wins = [
   { ix: '01', nm: 'Hack4Gov 3 — Region VI Champion', ds: 'Led ISAT U team · day-long CTF · July 16, 2024' },
   { ix: '02', nm: 'DOH Hack4Health — Top 10 National Finalist', ds: 'AbTech emergency response · DAP Tagaytay' },
   { ix: '03', nm: 'Civil Service Professional Passer', ds: 'Professional eligibility' },
-  { ix: '04', nm: 'Top 101 · v1t Online CTF', ds: 'Placed among 1,300 participants' },
+  { ix: '04', nm: 'Top 101 · v1t Online CTF', ds: 'Ranked in the top 101 of 1,300+ participants' },
   { ix: '05', nm: 'Dean’s Lister · TOPCIT IT Competency Taker', ds: 'Academic recognition · IT competency assessment' },
-  { ix: '06', nm: 'Full-stack + IoT builds shipped', ds: 'Coop payments · electrical monitor · Thribo app' },
-  { ix: '07', nm: 'AI prototype for accessibility', ds: 'On-device ASL interpretation · CNN + TFLite' },
-  { ix: '08', nm: 'Clinic workflows + content-driven storefronts', ds: 'EHR prototype · Kim Flower Shop · Docker + CI pipelines' },
 ];
 ---
 
@@ -166,7 +163,7 @@ const wins = [
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#070a08" />
-  <meta name="description" content="Leandro Jose Untal is a full-stack software developer and DevOps engineer based in Iloilo, Philippines, building web apps, clinic workflows and automated delivery pipelines." />
+  <meta name="description" content="Leandro Jose Untal is a full-stack software developer and DevOps engineer based in Iloilo, Philippines, building web and mobile apps, desktop developer tools and automated delivery pipelines." />
   <title>Leandro Jose Untal — Full-stack Software Developer &amp; DevOps Engineer</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23070a08'/%3E%3Cpath d='M6 9l8 7-8 7' fill='none' stroke='%2300ff66' stroke-width='3'/%3E%3Crect x='16' y='21' width='10' height='3' fill='%2300ff66'/%3E%3C/svg%3E" />
 </head>
@@ -192,7 +189,7 @@ const wins = [
       <a href="#ops" data-scramble>Field-Notes</a>
       <a href="#arsenal" data-scramble>Arsenal</a>
       <a href="#contact" data-scramble>Contact</a>
-      <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" data-scramble>Resume ↗</a>
+      <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" data-scramble>Résumé ↗</a>
       <span class="nav-ind" aria-hidden="true"></span>
     </nav>
   </div>
@@ -212,7 +209,7 @@ const wins = [
           <span class="glitch idle thin" data-text="Untal">Untal</span>
         </h1>
         <div class="role" aria-live="polite"><span class="pfx">&gt; </span><span id="role">Full-stack software developer</span><span class="caret" aria-hidden="true"></span></div>
-        <p class="lede">Computer Science graduate and full-stack software developer based in Iloilo, Philippines, with 2+ years in web and mobile development and 3+ years in freelance IT maintenance. I build useful applications and the workflows that help them ship. Hack4Gov Region VI champion and DOH Hack4Health Top 10 finalist.</p>
+        <p class="lede">Computer Science graduate and full-stack software developer based in Iloilo, Philippines, with 2+ years in web and mobile development and 3+ years in freelance IT maintenance. I build applications end to end — from the interface to the pipeline that ships it. Hack4Gov Region VI champion and DOH Hack4Health Top 10 finalist.</p>
         <div class="cta">
           <a class="btn" href="#work" data-scramble>View work</a>
           <a class="btn ghost" href="/resume.pdf" target="_blank" rel="noopener noreferrer" data-scramble>View résumé</a>
@@ -244,14 +241,13 @@ const wins = [
       </div>
       <div class="about-grid">
         <div class="about-copy">
-          <p>I'm <strong>Leandro Jose Endriga Untal</strong>, a <strong>Computer Science graduate</strong> and full-stack software developer based in Iloilo, Philippines. I bring over two years of web and mobile development experience, alongside more than three years of freelance IT maintenance work.</p>
-          <p>My recent work includes a <strong>clinic EHR prototype</strong> for patient records, scheduling and QR queues, and <strong>Kim Flower Shop</strong>, an Astro storefront with a Sanity-managed catalog. I use <strong>Docker, GitHub Actions and CI/CD</strong> to make projects easier to build, test and deliver.</p>
-          <p>My projects also span cashless campus payments, <strong>real-time electrical monitoring</strong> and an on-device <strong>ASL interpreter using CNNs and TensorFlow Lite</strong>. I’m currently expanding my skills in cybersecurity and ethical hacking.</p>
+          <p>Recently I built <strong>XICAR</strong>, a ride-hailing app for Iloilo, from scratch; <strong>Condurence</strong>, a native desktop environment for orchestrating AI coding agents (Rust, Tauri, React); and <strong>IloX</strong>, a PWA that sends Bollinger Band trading alerts. Earlier work includes a <strong>clinic EHR prototype</strong> and <strong>Kim Flower Shop</strong>, an Astro storefront with a Sanity-managed catalog. I use <strong>Docker, GitHub Actions and CI/CD</strong> to make projects easier to build, test and deliver.</p>
+          <p>My projects also span cashless campus payments, <strong>real-time electrical monitoring</strong> and an on-device <strong>ASL interpreter using CNNs and TensorFlow Lite</strong>. Security is where I sharpen my instincts — through CTFs, labs and competition.</p>
           <p>Hackathons shaped how I work: rapid prototyping, collaboration and clear decisions under pressure. I led my team to the <strong>Hack4Gov Region VI championship</strong> and reached the <strong>DOH Hack4Health national Top 10</strong> with AbTech.</p>
           <dl class="roe">
             <dt>Scope</dt><dd>Real users, real constraints, usable systems</dd>
             <dt>Method</dt><dd>Clear interfaces, reproducible builds, automated checks</dd>
-            <dt>Mode</dt><dd>Team player · detail-oriented · problem-solver</dd>
+            <dt>Mode</dt><dd>Ship small, verify often, automate the repeats</dd>
           </dl>
         </div>
         <figure class="loc-card map-card" data-spot id="locCard" style="margin:0" data-view="earth">
@@ -322,18 +318,18 @@ const wins = [
       <div class="sec-head">
         <span class="path">~/<em>work</em> $ ls projects/ --grid</span>
         <h2 class="glitch" data-text="Selected Work">Selected Work</h2>
-        <p class="lede">Recent clinic and storefront projects, alongside cashless payments, security labs, connected devices and on-device AI. Explore the code or open a project preview.</p>
+        <p class="lede">Ride-hailing, agent tooling and trading alerts, alongside clinic workflows, storefronts, cashless payments, security labs, connected devices and on-device AI. Explore the code or open a project preview.</p>
       </div>
       <div class="cards">
         <article class="card" data-spot>
           <span class="corner tl"></span><span class="corner br"></span>
-          <div class="card-top"><span>PRJ_01 · RIDE-HAILING PLATFORM</span><span class="status dev">CONTRIBUTOR</span></div>
+          <div class="card-top"><span>PRJ_01 · RIDE-HAILING PLATFORM</span><span class="status dev">FULL-STACK</span></div>
           <div class="project-gallery" aria-label="XICAR customer app home screen">
             <button class="project-shot shot-open" data-full="/projects/xicar-customer-home.jpeg" data-title="XICAR customer app · home" aria-label="Enlarge XICAR customer app home screenshot"><img src="/projects/xicar-customer-home.jpeg" alt="XICAR customer app home screen with ride and delivery options, a featured promotion, and bottom navigation" loading="lazy" /></button>
           </div>
           <h3>XICAR Ride-Hailing Platform</h3>
-          <p>Built a ride-hailing app for Iloilo from the ground up. Contributed across mobile delivery and DevOps, including staging and beta environments, CI/CD automation, self-hosted services, and server and secrets management.</p>
-          <div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Mobile</span><span class="tag">CI/CD</span><span class="tag">DevOps</span></div>
+          <p>Built XICAR, a ride-hailing app for Iloilo, from scratch — the mobile app, the backend and the delivery around it: staging and beta environments, CI/CD automation, self-hosted services, and server and secrets management.</p>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Mobile</span><span class="tag">Full-stack</span><span class="tag">CI/CD</span><span class="tag">DevOps</span></div>
         </article>
         {projects.map((p) => (
           <article class="card" data-spot>
@@ -368,7 +364,7 @@ const wins = [
           <div class="card-top"><span>LOG_01</span><span class="status live">HACK4GOV</span></div>
           <h3>Leading under pressure</h3>
           <p>Led the ISAT U team through a day-long CTF. Fast triage, clear comms, no panic — top spot at the 2024 Region VI finals.</p>
-          <div class="tags"><span class="tag">CTF captain</span><span class="tag"> teamwork</span></div>
+          <div class="tags"><span class="tag">CTF captain</span><span class="tag">Teamwork</span></div>
         </article>
         <article class="card" data-spot>
           <span class="corner tl"></span><span class="corner br"></span>
